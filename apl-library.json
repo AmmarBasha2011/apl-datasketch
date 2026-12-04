@@ -1,0 +1,20 @@
+{
+  "name": "datasketch",
+  "package": "datasketch",
+  "version": "1.0.0",
+  "title": "مكتبة datasketch — مكتبة datasketch للغة APL للغة APL",
+  "description": "مكتبة datasketch للغة APL. كلمات عربية للغة APL تلف حزمة datasketch.",
+  "entry": "datasketch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datasketch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datasketch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datasketch"
+}
