@@ -3,7 +3,7 @@
  "package": "datasketch",
  "version": "1.0.0",
  "title": "مكتبة datasketch للغة APL",
- "description": "مكتبة datasketch للغة APL. كلمات عربية للغة APL تلف حزمة datasketch.",
+ "description": "هياكل بيانات احتمالية للمجموعات الضخمة بأسماء عربية: تشابه Jaccard وحجم البايتات.",
  "entry": "datasketch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
